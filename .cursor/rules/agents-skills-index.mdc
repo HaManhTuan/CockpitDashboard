@@ -1,0 +1,12 @@
+---
+description: Chỉ báo vị trí Agent Skills — không lặp chi tiết (xem rule theo file đang mở).
+alwaysApply: true
+---
+
+# Agent Skills (`.agents/skills/`)
+
+- **Nguồn chuẩn:** mỗi thư mục skill có `SKILL.md` + `reference(s)/`; dùng công cụ Read khi cần chi tiết.
+- **Kích hoạt theo ngữ cảnh:** khi làm việc trên `.vue`, `stores/`, `router/`, `composables/`, cấu hình Tailwind, **animation / motion** (`.vue`, `.css`), hoặc **`supabase/`**, file **`.sql`**, **migration**, Cursor nạp rule tương ứng — ưu tiên rule đó thay vì chỉ dựa vào chỉ mục này.
+- **Animation & motion:** skill **`animate`** — mặc định **[Animate.css](https://animate.style/)** v4 (prefix `animate__`), kết hợp Vue/Tailwind; **`prefers-reduced-motion`** (thư viện đã hỗ trợ — không ghi đè); đọc `.agents/skills/animate/SKILL.md`.
+- **Postgres / Supabase:** skill **`supabase-postgres-best-practices`** — query, index, schema, RLS, connection pooling; đọc `SKILL.md` rồi mở từng file trong `references/` theo prefix (`query-`, `conn-`, `security-`, …).
+- **Stack mặc định frontend:** Vue 3, Composition API, `<script setup lang="ts">`, trừ khi codebase quy định khác và đã ghi rõ trong PR/task.
